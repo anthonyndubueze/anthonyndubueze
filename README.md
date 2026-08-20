@@ -1,6 +1,6 @@
 # Hi, I'm Anthony Okechukwu Ndubueze 👋
 
-I'm a Mathematics graduate and aspiring Data Analyst passionate about using data to solve problems and support better decision-making.
+I'm a Mathematics graduate and Data Analyst passionate about using data to solve problems and support better decision-making.
 
 ## 🛠️ Skills
 
