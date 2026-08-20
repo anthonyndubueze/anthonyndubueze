@@ -25,5 +25,6 @@ Excel/Power Query project focused on cleaning and preparing messy data for analy
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn]
-- Email: [Your Email]
+- LinkedIn: [Anthony Okechukwu Ndubueze]
+- X: [AnthonyOkey11]
+- Email: [anthonyndubueze811@gmail.com]
