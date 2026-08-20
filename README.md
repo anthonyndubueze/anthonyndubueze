@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Anthony Okechukwu Ndubueze 👋
 
-<!--
-**anthonyndubueze/anthonyndubueze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Mathematics graduate and aspiring Data Analyst passionate about using data to solve problems and support better decision-making.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Excel
+- Power BI
+- SQL
+- Power Query
+- Data Cleaning
+- Data Visualization
+- Dashboard Development
+
+## 📊 Featured Projects
+
+### Sales Performance Analysis
+Power BI dashboard analyzing sales, revenue, profit and customer performance.
+
+### Employee Attrition Analysis
+Analysis of employee data to identify factors associated with employee attrition.
+
+### Data Cleaning & Analysis
+Excel/Power Query project focused on cleaning and preparing messy data for analysis.
+
+## 📫 Connect With Me
+
+- LinkedIn: [Your LinkedIn]
+- Email: [Your Email]
